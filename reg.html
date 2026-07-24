@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registration Form</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <a class="logo" href="index.HTML">WB INTERIOR ACADEMY</a>
+            <nav>
+                <a href="index.HTML">Home</a>
+                <a href="contact.html">Contact</a>
+                <a href="reg.html">Register</a>
+            </nav>
+        </header>
+
+        <main class="container">
+            <h1>Student Registration Form</h1>
+            <p class="page-intro">Create your student profile and begin your interior design journey with WB Interior Academy.</p>
+
+            <form action="#">
+                <label for="fullname">Full Name:</label>
+                <input id="fullname" type="text" name="fullname" required>
+
+                <label for="email">Email:</label>
+                <input id="email" type="email" name="email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input id="phone" type="tel" name="phone" required>
+
+                <label for="dob">Date of Birth:</label>
+                <input id="dob" type="date" name="dob" required>
+
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </div>
+
+                <label for="course">Course Applying For:</label>
+                <select id="course" name="course">
+                    <option>Interior Design Training</option>
+                    <option>Residential Interior Design</option>
+                    <option>Commercial Interior Design</option>
+                    <option>Office Space Design</option>
+                    <option>Home Renovation Consultation</option>
+                    <option>Space Planning Services</option>
+                    <option>Furniture Selection and Styling</option>
+                    <option>Colour Consultation</option>
+                    <option>Lighting Design Consultation</option>
+                    <option>Window Treatment Design</option>
+                    <option>Kitchen and Bathroom Design</option>
+                    <option>Custom Furniture Design</option>
+                    <option>Interior Decoration</option>
+                    <option>3D Interior Visualization</option>
+                    <option>Project Supervision</option>
+                    <option>Design Consultancy</option>
+                    <option>Home Staging Services</option>
+                    <option>Interior Design Workshops</option>
+                    <option>Student Mentorship and Career Coaching</option>
+                    <option>Professional Interior Design Certification</option>
+                </select>
+
+                <label for="address">Home Address:</label>
+                <textarea id="address" rows="4" cols="40"></textarea>
+
+                <label for="photo">Upload Passport Photograph:</label>
+                <input id="photo" type="file">
+
+                <label for="password">Create Password:</label>
+                <input id="password" type="password" required>
+
+                <label for="confirm">Confirm Password:</label>
+                <input id="confirm" type="password" required>
+
+                <div class="button-row">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </div>
+            </form>
+        </main>
+    </body>
+</html>
